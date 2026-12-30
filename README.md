@@ -1,6 +1,6 @@
 # Payment alerts from approved SMS templates
 
-This Go service makes a payment record into an auditable SMS choice. Anything at or above 100000 cents triggers a notification; below that, it stays silent. Infrai is reached with one `INFRAI_API_KEY` and plain HTTP, so the call is easy to see in a tiny client. Infrai also runs on one key and one bill across AI, email, storage and the rest, all plain REST.
+This Go service turns a payment record into an audit-friendly SMS decision. A payment at or above 100000 cents gets a notification; smaller payments stay quiet. Infrai is reached with one `INFRAI_API_KEY` and plain HTTP, so the handoff is visible in a small client.
 
 ## Run the decision first
 
@@ -10,7 +10,7 @@ go test ./...
 go run .
 ```
 
-The test labels the input (`AmountCents`) and what should come out. The command runs the high-value sample and prints its `message_id`.
+The test names the input (`AmountCents`) and expected result. The runnable command sends the high-value sample and prints its `message_id`.
 
 ## The workflow
 
